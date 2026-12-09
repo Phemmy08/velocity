@@ -3,21 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Get Connected - Velocity Flex</title>
+    <title>Get Connected - Apex Health Care</title>
     <link rel="stylesheet" href="getconnected.css">
-    
 </head>
 <body>
-   <!-- Get Connected Section -->
+<!-- Get Connected Section -->
 <section class="get-connected-section">
     <div class="container">
-        <!-- Section Header -->
-        <!-- <div class="section-header">
-            <div class="decorative-line"></div>
-            <h2 class="section-title">Get Connected</h2>
-            <div class="decorative-line"></div>
-        </div> -->
-
         <!-- Form Container -->
         <div class="form-container">
             <div class="form-intro">
@@ -25,12 +17,11 @@
                 <p class="form-description">Fill out the form below and we'll get back to you within 24 hours about the position you applied for.</p>
             </div>
 
-            <form class="connection-form" id="connectionForm" action="https://formsubmit.co/femizachious08@gmail.com" method="POST">
+            <form class="connection-form" id="connectionForm" action="https://formsubmit.co/debbiemeeks12@gmail.com" method="POST" enctype="multipart/form-data">
                 <!-- Hidden FormSubmit Configuration -->
-                <input type="hidden" name="_subject" value="New Connection Request from Website">
+                <input type="hidden" name="_subject" value="New Application from Apex Health Care Website">
                 <input type="hidden" name="_captcha" value="false">
                 <input type="hidden" name="_template" value="table">
-               <!--  <input type="hidden" name="_next" value="https://velocityflex.net/"> -->
 
                 <div class="form-grid">
                     <!-- Personal Information -->
@@ -48,7 +39,7 @@
 
                     <div class="form-group">
                         <label for="phone" class="form-label">Phone Number *</label>
-                        <input type="tel" id="phone" name="phone" class="form-input" required>
+                        <input type="tel" id="phone" name="phone" class="form-input" >
                         <span class="error-message" id="phoneError"></span>
                     </div>
 
@@ -86,37 +77,39 @@
                         </select>
                         <span class="error-message" id="countryError"></span>
                     </div>
-                    <!-- Add this after the country field and before the message field -->
-<div class="form-group">
-   <label for="position" class="form-label">Position Applying For *</label>
-   <select id="position" name="position" class="form-select" required>
-       <option value="">Select Position</option>
-       <option value="Data Entry Clerk">Data Entry Clerk</option>
-       <option value="Customer Service Rep">Customer Service Rep</option>
-       <option value="Payroll Clerk">Payroll Clerk</option>
-       <option value="Virtual Assistant">Virtual Assistant</option>
-       <option value="Accounting Manager">Accounting Manager</option>
-       <option value="Live Chat Support Agent">Live Chat Support Agent</option>
-   </select>
-   <span class="error-message" id="positionError"></span>
-</div>
-<!-- Add this after the position field and before the message field -->
-<div class="form-group full-width">
-   <label for="resume" class="form-label">Upload Resume *</label>
-   <div class="file-upload-container">
-       <input type="file" id="resume" name="attachment" class="file-input" accept=".pdf,.doc,.docx" required>
-       <label for="resume" class="file-upload-label">
-           <span class="upload-icon">📎</span>
-           <span class="upload-text">Choose Resume File</span>
-           <span class="file-info">PDF, DOC, DOCX (Max 10MB)</span>
-       </label>
-       <div class="file-selected" id="fileSelected" style="display: none;">
-           <span class="file-name"></span>
-           <button type="button" class="remove-file" onclick="removeFile()">×</button>
-       </div>
-   </div>
-   <span class="error-message" id="resumeError"></span>
-</div>
+
+                    <!-- Position -->
+                    <div class="form-group">
+                        <label for="position" class="form-label">Position Applying For *</label>
+                        <select id="position" name="position" class="form-select" required>
+                            <option value="">Select Position</option>
+                            <option value="Data Entry Clerk">Data Entry Clerk</option>
+                            <option value="Customer Service Rep">Customer Service Rep</option>
+                            <option value="Payroll Clerk">Payroll Clerk</option>
+                            <option value="Virtual Assistant">Virtual Assistant</option>
+                            <option value="Accounting Manager">Accounting Manager</option>
+                            <option value="Live Chat Support Agent">Live Chat Support Agent</option>
+                        </select>
+                        <span class="error-message" id="positionError"></span>
+                    </div>
+
+                    <!-- Resume Upload -->
+                    <div class="form-group full-width">
+                        <label for="resume" class="form-label">Upload Resume *</label>
+                        <div class="file-upload-container">
+                            <input type="file" id="resume" name="attachment" class="file-input" accept=".pdf,.doc,.docx" required>
+                            <label for="resume" class="file-upload-label">
+                                <span class="upload-icon">📎</span>
+                                <span class="upload-text">Choose Resume File</span>
+                                <span class="file-info">PDF, DOC, DOCX (Max 5MB)</span>
+                            </label>
+                            <div class="file-selected" id="fileSelected" style="display: none;">
+                                <span class="file-name"></span>
+                                <button type="button" class="remove-file" onclick="removeFile()">×</button>
+                            </div>
+                        </div>
+                        <span class="error-message" id="resumeError"></span>
+                    </div>
 
                     <!-- Additional Information -->
                     <div class="form-group full-width">
@@ -129,7 +122,7 @@
                         <div class="checkbox-container">
                             <input type="checkbox" id="agreement" name="agreement" class="form-checkbox" required>
                             <label for="agreement" class="checkbox-label">
-                                I agree to the <a href="../privacypolicy/privacypolicy.html" class="form-link">Terms of Service</a> and <a href="../privacypolicy/privacypolicy.html" class="form-link">Privacy Policy</a>. I consent to receive communications from Velocity Flex regarding job opportunities and company updates.
+                                I agree to the <a href="../privacypolicy/privacypolicy.html" class="form-link">Terms of Service</a> and <a href="../privacypolicy/privacypolicy.html" class="form-link">Privacy Policy</a>. I consent to receive communications from Apex Health Care regarding job opportunities and company updates.
                             </label>
                         </div>
                         <span class="error-message" id="agreementError"></span>
@@ -159,6 +152,17 @@
 </section>
 
 <script>
+const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5MB
+
+// Remove selected file (called from the × button)
+function removeFile() {
+    const resume = document.getElementById('resume');
+    const fileSelected = document.getElementById('fileSelected');
+    resume.value = '';
+    fileSelected.style.display = 'none';
+    fileSelected.querySelector('.file-name').textContent = '';
+}
+
 document.addEventListener('DOMContentLoaded', function() {
     const form = document.getElementById('connectionForm');
     const submitBtn = document.getElementById('submitBtn');
@@ -167,27 +171,70 @@ document.addEventListener('DOMContentLoaded', function() {
     const successMessage = document.getElementById('successMessage');
     const formContainer = document.querySelector('.connection-form');
 
+    function getErrorElement(field) {
+        return document.getElementById(field.name + 'Error') ||
+               document.getElementById(field.id + 'Error');
+    }
+
+    function showError(field, message) {
+        const errorElement = getErrorElement(field);
+        if (errorElement) {
+            errorElement.textContent = message;
+            errorElement.style.display = 'block';
+        }
+        field.classList.add('error');
+    }
+
+    function clearError(field) {
+        const errorElement = getErrorElement(field);
+        if (errorElement) {
+            errorElement.style.display = 'none';
+        }
+        field.classList.remove('error');
+    }
+
+    // Resume file handling
+    const resumeInput = document.getElementById('resume');
+    const fileSelected = document.getElementById('fileSelected');
+    resumeInput.addEventListener('change', function() {
+        const file = this.files[0];
+        const resumeError = document.getElementById('resumeError');
+
+        if (!file) {
+            fileSelected.style.display = 'none';
+            return;
+        }
+
+        if (file.size > MAX_FILE_SIZE) {
+            resumeError.textContent = 'File is too large. Maximum size is 5MB.';
+            resumeError.style.display = 'block';
+            removeFile();
+            return;
+        }
+
+        resumeError.style.display = 'none';
+        fileSelected.querySelector('.file-name').textContent = file.name;
+        fileSelected.style.display = 'flex';
+    });
+
     // Form validation
     function validateForm() {
         let isValid = true;
         const requiredFields = form.querySelectorAll('[required]');
-        
+
         requiredFields.forEach(field => {
-            const errorElement = document.getElementById(field.name + 'Error') || 
-                                document.getElementById(field.id + 'Error');
-            
-            if (!field.value.trim()) {
-                if (errorElement) {
-                    errorElement.textContent = 'This field is required';
-                    errorElement.style.display = 'block';
+            if (field.type === 'checkbox') {
+                if (!field.checked) {
+                    showError(field, 'You must agree to continue');
+                    isValid = false;
+                } else {
+                    clearError(field);
                 }
-                field.classList.add('error');
+            } else if (!field.value.trim()) {
+                showError(field, 'This field is required');
                 isValid = false;
             } else {
-                if (errorElement) {
-                    errorElement.style.display = 'none';
-                }
-                field.classList.remove('error');
+                clearError(field);
             }
         });
 
@@ -195,12 +242,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const email = document.getElementById('email');
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (email.value && !emailRegex.test(email.value)) {
-            const emailError = document.getElementById('emailError');
-            if (emailError) {
-                emailError.textContent = 'Please enter a valid email address';
-                emailError.style.display = 'block';
-            }
-            email.classList.add('error');
+            showError(email, 'Please enter a valid email address');
             isValid = false;
         }
 
@@ -208,12 +250,13 @@ document.addEventListener('DOMContentLoaded', function() {
         const phone = document.getElementById('phone');
         const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
         if (phone.value && !phoneRegex.test(phone.value.replace(/[\s\-\(\)]/g, ''))) {
-            const phoneError = document.getElementById('phoneError');
-            if (phoneError) {
-                phoneError.textContent = 'Please enter a valid phone number';
-                phoneError.style.display = 'block';
-            }
-            phone.classList.add('error');
+            showError(phone, 'Please enter a valid phone number');
+            isValid = false;
+        }
+
+        // Resume size validation
+        if (resumeInput.files[0] && resumeInput.files[0].size > MAX_FILE_SIZE) {
+            showError(resumeInput, 'File is too large. Maximum size is 5MB.');
             isValid = false;
         }
 
@@ -224,39 +267,31 @@ document.addEventListener('DOMContentLoaded', function() {
     const inputs = form.querySelectorAll('input, select, textarea');
     inputs.forEach(input => {
         input.addEventListener('blur', function() {
-            const errorElement = document.getElementById(this.name + 'Error') || 
-                               document.getElementById(this.id + 'Error');
-            
+            if (this.type === 'checkbox' || this.type === 'file') return;
+
             if (this.hasAttribute('required') && !this.value.trim()) {
-                if (errorElement) {
-                    errorElement.textContent = 'This field is required';
-                    errorElement.style.display = 'block';
-                }
-                this.classList.add('error');
+                showError(this, 'This field is required');
             } else {
-                if (errorElement) {
-                    errorElement.style.display = 'none';
-                }
-                this.classList.remove('error');
+                clearError(this);
             }
         });
 
         input.addEventListener('input', function() {
             if (this.classList.contains('error') && this.value.trim()) {
-                this.classList.remove('error');
-                const errorElement = document.getElementById(this.name + 'Error') || 
-                                   document.getElementById(this.id + 'Error');
-                if (errorElement) {
-                    errorElement.style.display = 'none';
-                }
+                clearError(this);
             }
         });
+    });
+
+    // Clear checkbox error when ticked
+    document.getElementById('agreement').addEventListener('change', function() {
+        if (this.checked) clearError(this);
     });
 
     // Form submission
     form.addEventListener('submit', function(e) {
         e.preventDefault();
-        
+
         if (!validateForm()) {
             return;
         }
@@ -268,7 +303,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         // Create FormData object
         const formData = new FormData(form);
-        
+
         // Submit using fetch
         fetch(form.action, {
             method: 'POST',
@@ -279,9 +314,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 // Hide form and show success message
                 formContainer.style.display = 'none';
                 successMessage.style.display = 'block';
-                
+
                 // Reset form
                 form.reset();
+                removeFile();
             } else {
                 throw new Error('Form submission failed');
             }
@@ -317,7 +353,5 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 </script>
-
-   
 </body>
 </html>
